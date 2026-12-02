@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id" data-theme="mocha">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kays — Developer</title>
+<meta name="description" content="Kays membuat situs, bot, dan alat kecil. Semua kodenya terbuka di GitHub.">
+<meta property="og:image" content="og.png">
+<link rel="icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#proyek">Lompat ke proyek</a>
+<header class="top">
+  <a href="#" class="brand" id="brand">~/kays</a>
+  <div class="tools">
+    <button id="pal" class="kbd" aria-label="Buka palet perintah"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+    <div class="themes" role="group" aria-label="Pilih tema">
+      <button data-t="mocha" title="Catppuccin Mocha" aria-label="Catppuccin Mocha"></button>
+      <button data-t="tokyo" title="Tokyo Night" aria-label="Tokyo Night"></button>
+      <button data-t="rose" title="Rosé Pine" aria-label="Rosé Pine"></button>
+      <button data-t="gruvbox" title="Gruvbox" aria-label="Gruvbox"></button>
+      <button data-t="nord" title="Nord" aria-label="Nord"></button>
+      <button data-t="latte" title="Catppuccin Latte" aria-label="Catppuccin Latte"></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1 id="word" aria-label="Kays"><span>k</span><span>a</span><span>y</span><span>s</span></h1>
+      <p class="intro">Developer yang membuat situs, bot, dan alat kecil. Semua kodenya terbuka di GitHub.</p>
+      <p class="cta"><a class="btn" href="#proyek">Lihat proyek</a><a class="btn ghost" href="https://github.com/AidansQwert">GitHub</a></p>
+    </div>
+    <figure class="term" aria-label="Terminal">
+      <div class="bar"><i></i><i></i><i></i><span>kays@web: ~</span></div>
+      <pre id="tty"></pre>
+    </figure>
+  </section>
+
+  <section id="proyek">
+    <h2>Proyek</h2>
+    <ul id="repos" class="repos"></ul>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <button id="mail" class="mail">halo@kays.my.id</button>
+    <p class="hint" id="hint">Klik untuk menyalin email.</p>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> Kays. Tema dari Catppuccin, Tokyo Night, Rosé Pine, Gruvbox, dan Nord. Coba tekan <kbd>/</kbd>.</footer>
+
+<dialog id="dlg" aria-label="Palet perintah">
+  <input id="q" placeholder="Ketik perintah, mis. tema…" aria-label="Cari perintah" autocomplete="off">
+  <ul id="cmds" role="listbox"></ul>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
