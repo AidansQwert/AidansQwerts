@@ -1,67 +1,101 @@
 <!doctype html>
-<html lang="id" data-theme="mocha">
+<html lang="id" data-theme="studio">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kays — Developer</title>
-<meta name="description" content="Kays membuat situs, bot, dan alat kecil. Semua kodenya terbuka di GitHub.">
-<meta property="og:image" content="og.png">
-<link rel="icon" href="icon.svg">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="Kays — developer independen yang membangun website, bot, dan tools kecil yang berguna.">
+  <meta property="og:title" content="Kays — Independent Developer">
+  <meta property="og:description" content="Membangun hal-hal kecil dengan dampak nyata.">
+  <meta property="og:type" content="website">
+  <title>Kays — Independent Developer</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('kays-theme')||'studio'}catch(e){}</script>
 </head>
 <body>
-<a class="skip" href="#proyek">Lompat ke proyek</a>
-<header class="top">
-  <a href="#" class="brand" id="brand">~/kays</a>
-  <div class="tools">
-    <button id="pal" class="kbd" aria-label="Buka palet perintah"><kbd>Ctrl</kbd><kbd>K</kbd></button>
-    <div class="themes" role="group" aria-label="Pilih tema">
-      <button data-t="mocha" title="Catppuccin Mocha" aria-label="Catppuccin Mocha"></button>
-      <button data-t="tokyo" title="Tokyo Night" aria-label="Tokyo Night"></button>
-      <button data-t="rose" title="Rosé Pine" aria-label="Rosé Pine"></button>
-      <button data-t="gruvbox" title="Gruvbox" aria-label="Gruvbox"></button>
-      <button data-t="nord" title="Nord" aria-label="Nord"></button>
-      <button data-t="latte" title="Catppuccin Latte" aria-label="Catppuccin Latte"></button>
+  <a class="skip-link" href="#main">Langsung ke konten</a>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="#home" aria-label="Kays, beranda"><span class="mark">k.</span><span>kays<span class="wordmark-dot">/</span>dev</span></a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#work">Proyek</a>
+      <a href="#about">Tentang</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <div class="theme-picker" role="group" aria-label="Pilih warna aksen">
+        <button class="theme-dot" data-theme-choice="studio" aria-label="Tema Violet" title="Violet"></button>
+        <button class="theme-dot" data-theme-choice="ocean" aria-label="Tema Ocean" title="Ocean"></button>
+        <button class="theme-dot" data-theme-choice="citrus" aria-label="Tema Citrus" title="Citrus"></button>
+      </div>
+      <a class="header-github" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     </div>
-  </div>
-</header>
+  </header>
 
-<main>
-  <section class="hero">
-    <div>
-      <h1 id="word" aria-label="Kays"><span>k</span><span>a</span><span>y</span><span>s</span></h1>
-      <p class="intro">Developer yang membuat situs, bot, dan alat kecil. Semua kodenya terbuka di GitHub.</p>
-      <p class="cta"><a class="btn" href="#proyek">Lihat proyek</a><a class="btn ghost" href="https://github.com/AidansQwert">GitHub</a></p>
-    </div>
-    <figure class="term" aria-label="Terminal">
-      <div class="bar"><i></i><i></i><i></i><span>kays@web: ~</span></div>
-      <pre id="tty"></pre>
-    </figure>
-  </section>
+  <main id="main" class="wrap">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-pulse"></span> INDEPENDENT DEVELOPER <span class="eyebrow-sep">/</span> INDONESIA</p>
+        <h1 id="hero-title">Membangun hal<br>kecil yang <span class="accent-text">berarti.</span></h1>
+        <p class="hero-lede">Aku Kays — developer yang suka mengubah ide jadi website, bot, dan tools yang benar-benar kepakai. Eksperimen boleh liar; hasilnya tetap rapi.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Jelajahi proyek <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Lihat GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span>Terbuka untuk ide seru</span><span class="meta-line"></span><span>Build in public</span></div>
+      </div>
 
-  <section id="proyek">
-    <h2>Proyek</h2>
-    <ul id="repos" class="repos"></ul>
-  </section>
+      <div class="hero-art reveal" aria-label="Ilustrasi abstrak ide menjadi produk digital">
+        <div class="art-grid"></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="orbit orbit-c"></div>
+        <div class="orbit-core"><span class="core-spark">✳</span><span class="core-label">IDE → BUILD</span></div>
+        <span class="float-chip chip-code">&lt;/&gt; <span>code</span></span>
+        <span class="float-chip chip-ship">✦ <span>ship it</span></span>
+        <span class="float-chip chip-play">✳ <span>stay curious</span></span>
+        <span class="art-index">001 — 026</span>
+      </div>
+      <a class="scroll-cue" href="#work" aria-label="Scroll ke proyek"><span></span> SCROLL TO EXPLORE</a>
+    </section>
 
-  <section id="kontak">
-    <h2>Kontak</h2>
-    <button id="mail" class="mail">halo@kays.my.id</button>
-    <p class="hint" id="hint">Klik untuk menyalin email.</p>
-  </section>
-</main>
+    <section class="work-section section-space" id="work" aria-labelledby="work-title">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">SELECTED WORK <span class="eyebrow-sep">/</span> OPEN SOURCE</p><h2 id="work-title">Dari ide ke <span class="accent-text">internet.</span></h2></div>
+        <p class="section-aside">Proyek publik yang sedang dan pernah aku utak-atik.</p>
+      </div>
+      <div class="work-toolbar reveal"><span id="repo-count">Mengambil proyek dari GitHub…</span><a href="https://github.com/AidansQwert?tab=repositories" target="_blank" rel="noreferrer">Semua repositori <span aria-hidden="true">↗</span></a></div>
+      <div id="repos" class="project-grid" aria-live="polite" aria-busy="true">
+        <div class="project-skeleton"></div><div class="project-skeleton"></div><div class="project-skeleton"></div>
+      </div>
+    </section>
 
-<footer>© <span id="yr"></span> Kays. Tema dari Catppuccin, Tokyo Night, Rosé Pine, Gruvbox, dan Nord. Coba tekan <kbd>/</kbd>.</footer>
+    <section class="about-section section-space" id="about" aria-labelledby="about-title">
+      <div class="about-mark reveal" aria-hidden="true"><span>k</span><i>✳</i></div>
+      <div class="about-copy reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Rasa ingin tahu,<br><span class="accent-text">dibikin nyata.</span></h2>
+        <p>Aku senang mengulik web, automasi, dan hal-hal yang bikin hidup digital sedikit lebih gampang. Biasanya mulai dari pertanyaan sederhana: “bisa nggak ya kalau…?” Lalu ya, kita cari tahu.</p>
+        <div class="skill-list" aria-label="Area yang sering dieksplorasi"><span>Web</span><span>Automation</span><span>Open source</span><span>Eksperimen</span></div>
+      </div>
+    </section>
 
-<dialog id="dlg" aria-label="Palet perintah">
-  <input id="q" placeholder="Ketik perintah, mis. tema…" aria-label="Cari perintah" autocomplete="off">
-  <ul id="cmds" role="listbox"></ul>
-</dialog>
-<div id="toast" role="status" aria-live="polite"></div>
-<script src="script.js"></script>
+    <section class="contact-section section-space" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card reveal">
+        <div class="contact-orb" aria-hidden="true">↗</div>
+        <p class="eyebrow">PUNYA IDE?</p>
+        <h2 id="contact-title">Yuk, bikin sesuatu<br>yang <span class="accent-text">menarik.</span></h2>
+        <p class="contact-copy">Ada proyek, kolaborasi, atau cuma mau ngobrolin ide? Pintuku terbuka.</p>
+        <div class="contact-actions"><a class="button button-primary" href="mailto:halo@kays.my.id">Email aku <span aria-hidden="true">↗</span></a><a class="social-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="wordmark" href="#home"><span class="mark">k.</span><span>dibuat dengan rasa ingin tahu.</span></a><span>© <span id="year"></span> Kays <span class="footer-sep">·</span> <span class="footer-location">Indonesia</span></span><a class="back-top" href="#home">Kembali ke atas ↑</a></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
 </body>
 </html>
