@@ -1,0 +1,19 @@
+/* Small finishing touches layered over the original visual system. */
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:theme-reveal .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes theme-reveal{from{clip-path:circle(0 at var(--theme-x,90% ) var(--theme-y,8%))}to{clip-path:circle(150% at var(--theme-x,90%) var(--theme-y,8%))}}
+.scroll-progress{position:fixed;inset:0 auto auto 0;z-index:30;width:100%;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;box-shadow:0 0 12px rgba(var(--accent-rgb),.65);pointer-events:none}
+.site-header{backdrop-filter:blur(16px)}
+.project-card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(280px circle at var(--pointer-x,50%) var(--pointer-y,50%),rgba(var(--accent-rgb),.13),transparent 72%);transition:opacity .25s ease}
+.project-card:hover::before{opacity:1}
+.project-card>*{position:relative}
+.code-note{position:absolute;z-index:3;right:-1%;bottom:3%;width:210px;overflow:hidden;border:1px solid rgba(var(--accent-rgb),.26);border-radius:10px;background:rgba(20,19,26,.94);box-shadow:0 18px 55px rgba(0,0,0,.4);backdrop-filter:blur(12px);transform:rotate(3deg);animation:code-note-float 5.5s ease-in-out infinite}
+.code-note-top{height:27px;display:flex;align-items:center;gap:4px;padding:0 9px;border-bottom:1px solid rgba(255,255,255,.07);color:#898591}
+.code-note-top>span{width:5px;height:5px;border-radius:50%;background:#fb7185}.code-note-top>span:nth-child(2){background:#fbbf24}.code-note-top>span:nth-child(3){background:#4ade80}.code-note-top b{margin-left:7px;font:8px "DM Mono",monospace;font-weight:400}
+.code-note pre{min-height:unset;margin:0;padding:10px 12px;color:#d9d5e0;font:9px/1.8 "DM Mono",monospace;white-space:pre-wrap}.code-key{color:#c4a7e7}.code-string{color:#a6e3a1}
+@keyframes code-note-float{50%{translate:0 -7px;rotate:-1deg}}
+.contact-card{isolation:isolate}.contact-card::after{content:"";position:absolute;z-index:-1;right:5%;top:-90px;width:300px;height:300px;border:1px solid rgba(var(--accent-rgb),.1);border-radius:50%;box-shadow:0 0 0 25px rgba(var(--accent-rgb),.025),0 0 0 55px rgba(var(--accent-rgb),.02);pointer-events:none}
+.button:focus-visible,.header-github:focus-visible,.main-nav a:focus-visible{outline-offset:5px}
+@media(max-width:600px){.code-note{right:0;bottom:0;width:180px;transform:scale(.88) rotate(3deg);transform-origin:bottom right}.art-index{left:2%;right:auto;bottom:4%}.contact-card::after{right:-42%;top:-10%}}
+@media(prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}.code-note{animation:none}}
