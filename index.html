@@ -22,14 +22,11 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
 
   <header class="site-header wrap">
     <a class="wordmark" href="#home" aria-label="Kays, home"><span class="mark">k.</span><span>kays<span class="wordmark-dot">/</span>dev</span></a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
-    </nav>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     <div class="header-actions">
       <div class="theme-picker" role="group" aria-label="Choose an accent theme">
         <button class="theme-dot" data-theme-choice="studio" aria-label="Violet theme" title="Violet theme"></button>
@@ -63,10 +60,17 @@
 
     <section class="work-section section-space" id="work" aria-labelledby="work-title">
       <div class="section-heading reveal"><div><p class="eyebrow">SELECTED WORK <span class="eyebrow-sep">/</span> OPEN SOURCE</p><h2 id="work-title">A few things out <span class="accent-text">in the world.</span></h2></div><p class="section-aside">A rotating selection of things I’ve been building, learning from, and sharing.</p></div>
+      <div class="github-stats reveal" aria-label="GitHub profile statistics">
+        <div><span class="stat-value" id="stat-repos">—</span><span class="stat-label">PUBLIC REPOS</span></div>
+        <div><span class="stat-value" id="stat-stars">—</span><span class="stat-label">STARS EARNED</span></div>
+        <div><span class="stat-value" id="stat-followers">—</span><span class="stat-label">FOLLOWERS</span></div>
+        <a class="stats-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+      </div>
       <div class="work-toolbar reveal"><span id="repo-count">Loading projects from GitHub…</span><a href="https://github.com/AidansQwert?tab=repositories" target="_blank" rel="noreferrer">All repositories <span aria-hidden="true">↗</span></a></div>
       <div class="project-tools reveal">
         <label class="project-search-wrap"><span class="visually-hidden">Search projects</span><span class="search-icon" aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Search projects…" autocomplete="off"><kbd>/</kbd></label>
         <label class="filter-wrap"><span class="visually-hidden">Filter projects by language</span><select id="language-filter"><option value="">All languages</option></select></label>
+        <label class="filter-wrap sort-wrap"><span class="visually-hidden">Sort projects</span><select id="project-sort"><option value="recent">Recently updated</option><option value="stars">Most stars</option><option value="name">Name A–Z</option></select></label>
         <span id="project-results" class="project-results" aria-live="polite"></span>
       </div>
       <div id="repos" class="project-grid" aria-live="polite" aria-busy="true"><div class="project-skeleton"></div><div class="project-skeleton"></div><div class="project-skeleton"></div></div>
@@ -79,11 +83,11 @@
     </section>
 
     <section class="contact-section section-space" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card reveal"><div class="contact-orb" aria-hidden="true">↗</div><p class="eyebrow">HAVE A GOOD ONE?</p><h2 id="contact-title">Let’s make<br>something <span class="accent-text">meaningful.</span></h2><p class="contact-copy">Have a project, a collaboration in mind, or just want to talk through an idea? My inbox is open.</p><div class="contact-actions"><a class="button button-primary" href="mailto:halo@kays.my.id">Say hello <span aria-hidden="true">↗</span></a><a class="social-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Or find me on GitHub <span aria-hidden="true">↗</span></a></div></div>
+      <div class="contact-card reveal"><div class="contact-orb" aria-hidden="true">↗</div><p class="eyebrow">HAVE A GOOD ONE?</p><h2 id="contact-title">Let’s make<br>something <span class="accent-text">meaningful.</span></h2><p class="contact-copy">Have a project, a collaboration in mind, or just want to talk through an idea? My inbox is open.</p><div class="contact-actions"><a class="button button-primary" href="mailto:kays@kays.my.id">Say hello <span aria-hidden="true">↗</span></a><button class="button button-quiet copy-email" id="copy-email" type="button" data-email="kays@kays.my.id">Copy email <span aria-hidden="true">⧉</span></button><a class="social-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Or find me on GitHub <span aria-hidden="true">↗</span></a></div><p class="copy-hint" id="copy-hint" aria-live="polite">kays@kays.my.id</p></div>
     </section>
   </main>
 
-  <footer class="site-footer wrap"><a class="wordmark" href="#home"><span class="mark">k.</span><span>made with curiosity.</span></a><span>© <span id="year"></span> Kays <span class="footer-sep">·</span> <span class="footer-location">Somewhere in Indonesia</span></span><a class="back-top" href="#home">Back to top ↑</a></footer>
+  <footer class="site-footer wrap"><a class="wordmark" href="#home"><span class="mark">k.</span><span>made with curiosity.</span></a><span>© <span id="year"></span> Kays <span class="footer-sep">·</span> <span class="footer-location">Somewhere in Indonesia · <time id="local-time">--:--</time> WIB</span></span><a class="back-top" href="#home">Back to top ↑</a></footer>
   <div id="toast" role="status" aria-live="polite"></div>
   <script src="script.js" defer></script>
   <script src="copy-guard.js" defer></script>
