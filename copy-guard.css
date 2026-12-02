@@ -1,0 +1,3 @@
+/* Make ordinary page copy/selection unavailable while leaving form controls usable. */
+body,body *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select,[contenteditable="true"],[role="textbox"]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}

@@ -28,9 +28,7 @@
   <header class="site-header wrap">
     <a class="wordmark" href="#home" aria-label="Kays, home"><span class="mark">k.</span><span>kays<span class="wordmark-dot">/</span>dev</span></a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
       <div class="theme-picker" role="group" aria-label="Choose an accent theme">
@@ -48,21 +46,13 @@
         <p class="eyebrow"><span class="status-pulse"></span> INDEPENDENT DEVELOPER <span class="eyebrow-sep">/</span> INDONESIA</p>
         <h1 id="hero-title">Small ideas.<br><span class="accent-text">Thoughtfully built.</span></h1>
         <p class="hero-lede">Hey, I’m Kays. I turn curious ideas into websites, bots, and little tools that make the internet—and everyday life—a bit better. Always experimenting. Always shipping with care.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
-          <a class="button button-quiet" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
-        </div>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a></div>
         <div class="hero-meta"><span>Open to interesting ideas</span><span class="meta-line"></span><span>Building in public</span></div>
       </div>
-
       <div class="hero-art reveal" aria-label="A playful orbiting illustration about turning ideas into software">
-        <div class="art-grid"></div>
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="orbit orbit-c"></div>
+        <div class="art-grid"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
         <div class="orbit-core"><span class="core-spark">✳</span><span class="core-label">IDEA → BUILD</span></div>
-        <span class="float-chip chip-code">&lt;/&gt; <span>make things</span></span>
-        <span class="float-chip chip-ship">✦ <span>ship it</span></span>
-        <span class="float-chip chip-play">✳ <span>stay curious</span></span>
+        <span class="float-chip chip-code">&lt;/&gt; <span>make things</span></span><span class="float-chip chip-ship">✦ <span>ship it</span></span><span class="float-chip chip-play">✳ <span>stay curious</span></span>
         <div class="code-note" aria-label="A tiny code thought"><div class="code-note-top"><span></span><span></span><span></span><b>thought.py</b></div><pre><span class="code-key">idea</span> = <span class="code-string">"what if…"</span>
 <span class="code-key">while</span> curious:
     build(<span class="code-string">idea</span>)</pre></div>
@@ -72,37 +62,30 @@
     </section>
 
     <section class="work-section section-space" id="work" aria-labelledby="work-title">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow">SELECTED WORK <span class="eyebrow-sep">/</span> OPEN SOURCE</p><h2 id="work-title">A few things out <span class="accent-text">in the world.</span></h2></div>
-        <p class="section-aside">A rotating selection of things I’ve been building, learning from, and sharing.</p>
-      </div>
+      <div class="section-heading reveal"><div><p class="eyebrow">SELECTED WORK <span class="eyebrow-sep">/</span> OPEN SOURCE</p><h2 id="work-title">A few things out <span class="accent-text">in the world.</span></h2></div><p class="section-aside">A rotating selection of things I’ve been building, learning from, and sharing.</p></div>
       <div class="work-toolbar reveal"><span id="repo-count">Loading projects from GitHub…</span><a href="https://github.com/AidansQwert?tab=repositories" target="_blank" rel="noreferrer">All repositories <span aria-hidden="true">↗</span></a></div>
-      <div id="repos" class="project-grid" aria-live="polite" aria-busy="true">
-        <div class="project-skeleton"></div><div class="project-skeleton"></div><div class="project-skeleton"></div>
+      <div class="project-tools reveal">
+        <label class="project-search-wrap"><span class="visually-hidden">Search projects</span><span class="search-icon" aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Search projects…" autocomplete="off"><kbd>/</kbd></label>
+        <label class="filter-wrap"><span class="visually-hidden">Filter projects by language</span><select id="language-filter"><option value="">All languages</option></select></label>
+        <span id="project-results" class="project-results" aria-live="polite"></span>
       </div>
+      <div id="repos" class="project-grid" aria-live="polite" aria-busy="true"><div class="project-skeleton"></div><div class="project-skeleton"></div><div class="project-skeleton"></div></div>
+      <div class="load-more-wrap"><button id="load-more" class="button button-quiet load-more" type="button" hidden>Show more projects <span aria-hidden="true">↓</span></button></div>
     </section>
 
     <section class="about-section section-space" id="about" aria-labelledby="about-title">
       <div class="about-mark reveal" aria-hidden="true"><span>k</span><i>✳</i></div>
-      <div class="about-copy reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curiosity,<br><span class="accent-text">made tangible.</span></h2>
-        <p>I like exploring the web, automation, and the small details that make digital things feel thoughtful. Most projects start with a simple question: “What if this could be easier?” Then I make a tiny version, learn from it, and keep going.</p>
-        <div class="skill-list" aria-label="Things I enjoy exploring"><span>Web</span><span>Automation</span><span>Open source</span><span>Experiments</span></div>
-      </div>
+      <div class="about-copy reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curiosity,<br><span class="accent-text">made tangible.</span></h2><p>I like exploring the web, automation, and the small details that make digital things feel thoughtful. Most projects start with a simple question: “What if this could be easier?” Then I make a tiny version, learn from it, and keep going.</p><div class="skill-list" aria-label="Things I enjoy exploring"><span>Web</span><span>Automation</span><span>Open source</span><span>Experiments</span></div></div>
     </section>
 
     <section class="contact-section section-space" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card reveal">
-        <div class="contact-orb" aria-hidden="true">↗</div>
-        <p class="eyebrow">HAVE A GOOD ONE?</p>
-        <h2 id="contact-title">Let’s make<br>something <span class="accent-text">meaningful.</span></h2>
-        <p class="contact-copy">Have a project, a collaboration in mind, or just want to talk through an idea? My inbox is open.</p>
-        <div class="contact-actions"><a class="button button-primary" href="mailto:halo@kays.my.id">Say hello <span aria-hidden="true">↗</span></a><a class="social-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Or find me on GitHub <span aria-hidden="true">↗</span></a></div>
-      </div>
+      <div class="contact-card reveal"><div class="contact-orb" aria-hidden="true">↗</div><p class="eyebrow">HAVE A GOOD ONE?</p><h2 id="contact-title">Let’s make<br>something <span class="accent-text">meaningful.</span></h2><p class="contact-copy">Have a project, a collaboration in mind, or just want to talk through an idea? My inbox is open.</p><div class="contact-actions"><a class="button button-primary" href="mailto:halo@kays.my.id">Say hello <span aria-hidden="true">↗</span></a><a class="social-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Or find me on GitHub <span aria-hidden="true">↗</span></a></div></div>
     </section>
   </main>
 
   <footer class="site-footer wrap"><a class="wordmark" href="#home"><span class="mark">k.</span><span>made with curiosity.</span></a><span>© <span id="year"></span> Kays <span class="footer-sep">·</span> <span class="footer-location">Somewhere in Indonesia</span></span><a class="back-top" href="#home">Back to top ↑</a></footer>
   <div id="toast" role="status" aria-live="polite"></div>
   <script src="script.js" defer></script>
+  <script src="copy-guard.js" defer></script>
 </body>
 </html>
