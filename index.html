@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101014">
+  <meta name="theme-color" content="#0b0d13">
   <meta name="description" content="Kays is an independent developer building thoughtful websites, bots, and small tools. Curious by default. Shipping with care.">
   <meta property="og:title" content="Kays — Independent Developer">
   <meta property="og:description" content="Small ideas, thoughtfully built into useful things.">
@@ -18,6 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="theme-aurora.css">
   <link rel="stylesheet" href="copy-guard.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kays","url":"https://kays.my.id/","email":"mailto:kays@kays.my.id","sameAs":["https://github.com/AidansQwert"],"jobTitle":"Independent Developer"}</script>
   <script>try{document.documentElement.dataset.theme=localStorage.getItem('kays-theme')||'studio'}catch(e){}</script>
@@ -39,7 +40,6 @@
       <a class="header-github" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-
   <main id="main" class="wrap">
     <section class="hero" id="home" aria-labelledby="hero-title">
       <div class="hero-copy reveal">
@@ -60,7 +60,6 @@
       </div>
       <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span> SCROLL TO EXPLORE</a>
     </section>
-
     <section class="work-section section-space" id="work" aria-labelledby="work-title">
       <div class="section-heading reveal"><div><p class="eyebrow">SELECTED WORK <span class="eyebrow-sep">/</span> OPEN SOURCE</p><h2 id="work-title">A few things out <span class="accent-text">in the world.</span></h2></div><p class="section-aside">A rotating selection of things I’ve been building, learning from, and sharing.</p></div>
       <div class="github-stats reveal" aria-label="GitHub profile statistics"><div><span class="stat-value" id="stat-repos">—</span><span class="stat-label">PUBLIC REPOS</span></div><div><span class="stat-value" id="stat-stars">—</span><span class="stat-label">STARS EARNED</span></div><div><span class="stat-value" id="stat-followers">—</span><span class="stat-label">FOLLOWERS</span></div><a class="stats-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a></div>
@@ -74,22 +73,18 @@
       <div id="repos" class="project-grid" aria-live="polite" aria-busy="true"><div class="project-skeleton"></div><div class="project-skeleton"></div><div class="project-skeleton"></div></div>
       <div class="load-more-wrap"><button id="load-more" class="button button-quiet load-more" type="button" hidden>Show more projects <span aria-hidden="true">↓</span></button></div>
     </section>
-
     <section class="about-section section-space" id="about" aria-labelledby="about-title">
       <div class="about-mark reveal" aria-hidden="true"><span>k</span><i>✳</i></div>
       <div class="about-copy reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curiosity,<br><span class="accent-text">made tangible.</span></h2><p>I like exploring the web, automation, and the small details that make digital things feel thoughtful. Most projects start with a simple question: “What if this could be easier?” Then I make a tiny version, learn from it, and keep going.</p><div class="skill-list" aria-label="Things I enjoy exploring"><span>Web</span><span>Automation</span><span>Open source</span><span>Experiments</span></div></div>
     </section>
-
     <section class="activity-section section-space" id="activity" aria-labelledby="activity-title">
       <div class="section-heading reveal"><div><p class="eyebrow">THE WORK IN PROGRESS</p><h2 id="activity-title">Recently <span class="accent-text">on GitHub.</span></h2></div><p class="section-aside">A little live window into what I’ve been up to. Powered by public activity.</p></div>
       <div id="activity-feed" class="activity-feed" aria-live="polite"><p class="activity-loading">Loading recent activity…</p></div>
     </section>
-
     <section class="contact-section section-space" id="contact" aria-labelledby="contact-title">
       <div class="contact-card reveal"><div class="contact-orb" aria-hidden="true">↗</div><p class="eyebrow">HAVE A GOOD ONE?</p><h2 id="contact-title">Let’s make<br>something <span class="accent-text">meaningful.</span></h2><p class="contact-copy">Have a project, a collaboration in mind, or just want to talk through an idea? My inbox is open.</p><div class="contact-actions"><a class="button button-primary" href="mailto:kays@kays.my.id">Say hello <span aria-hidden="true">↗</span></a><button class="button button-quiet copy-email" id="copy-email" type="button" data-email="kays@kays.my.id">Copy email <span aria-hidden="true">⧉</span></button><button class="social-link share-site" id="share-site" type="button">Share this site <span aria-hidden="true">↗</span></button><a class="social-link" href="https://github.com/AidansQwert" target="_blank" rel="noreferrer">Or find me on GitHub <span aria-hidden="true">↗</span></a></div><p class="copy-hint" id="copy-hint" aria-live="polite">kays@kays.my.id</p></div>
     </section>
   </main>
-
   <footer class="site-footer wrap"><a class="wordmark" href="#home"><span class="mark">k.</span><span>made with curiosity.</span></a><span>© <span id="year"></span> Kays <span class="footer-sep">·</span> <span class="footer-location">Somewhere in Indonesia · <time id="local-time">--:--</time> WIB</span></span><a class="back-top" href="#home">Back to top ↑</a></footer>
   <dialog class="command-palette" id="command-palette" aria-label="Command palette"><label class="visually-hidden" for="palette-search">Search actions</label><input id="palette-search" type="search" placeholder="Jump to a section or action…" autocomplete="off"><ul id="palette-items" role="listbox"></ul><p class="palette-hint"><kbd>↑</kbd><kbd>↓</kbd> navigate <kbd>↵</kbd> select <kbd>esc</kbd> close</p></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
