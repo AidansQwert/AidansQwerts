@@ -1,0 +1,31 @@
+/* INK & AURORA — refined dark editorial theme */
+:root{--bg:#0b0d13;--surface:#11151e;--surface-2:#171c28;--text:#f4f4fb;--muted:#a3aabc;--line:rgba(207,218,255,.12);--accent:#b6a2ff;--accent-2:#86e5ff;--accent-rgb:182,162,255;--green:#83edc2;--shadow:0 28px 90px rgba(0,0,0,.42)}
+[data-theme="ocean"]{--accent:#78dfff;--accent-2:#b5c5ff;--accent-rgb:120,223,255;--green:#83edc2}
+[data-theme="citrus"]{--accent:#d9f36a;--accent-2:#ffca88;--accent-rgb:217,243,106;--green:#d9f36a}
+html{scroll-padding-top:104px}
+body{background-color:var(--bg);background-image:radial-gradient(ellipse at 75% 4%,rgba(var(--accent-rgb),.095),transparent 34rem),radial-gradient(ellipse at 5% 38%,rgba(74,147,255,.055),transparent 30rem),linear-gradient(rgba(220,230,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(220,230,255,.018) 1px,transparent 1px);background-size:auto,auto,68px 68px,68px 68px;background-attachment:fixed}
+body::before{opacity:.42;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+.site-header{background:rgba(11,13,19,.74);border-bottom-color:rgba(207,218,255,.13)}
+.mark{background:linear-gradient(145deg,rgba(var(--accent-rgb),.13),rgba(134,229,255,.035));border-color:rgba(var(--accent-rgb),.46);box-shadow:inset 0 0 24px rgba(var(--accent-rgb),.09),0 0 24px rgba(var(--accent-rgb),.07)}
+.hero{min-height:700px}.hero h1,.section-heading h2,.about-copy h2,.contact-card h2{text-wrap:balance}
+.accent-text{background:linear-gradient(105deg,var(--accent) 10%,var(--accent-2) 88%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-art{filter:drop-shadow(0 22px 65px rgba(0,0,0,.2))}.art-grid{opacity:.32;background-size:22px 22px}
+.orbit-a{border-color:rgba(var(--accent-rgb),.24);box-shadow:0 0 50px rgba(var(--accent-rgb),.035)}.orbit-b{border-color:rgba(212,224,255,.13)}.orbit-c{border-color:rgba(134,229,255,.15)}
+.orbit-core{border-color:rgba(var(--accent-rgb),.55);background:radial-gradient(circle at 38% 30%,rgba(var(--accent-rgb),.24),rgba(14,17,26,.97) 72%);box-shadow:0 0 90px rgba(var(--accent-rgb),.14),inset 0 0 38px rgba(var(--accent-rgb),.09)}
+.float-chip{background:rgba(17,21,30,.88);border-color:rgba(207,218,255,.15);box-shadow:0 16px 55px rgba(0,0,0,.36),inset 0 1px rgba(255,255,255,.045)}
+.button-primary{background:linear-gradient(110deg,var(--accent),var(--accent-2));box-shadow:0 8px 32px rgba(var(--accent-rgb),.2)}
+.button-quiet,.header-github{background:rgba(255,255,255,.018);border-color:rgba(207,218,255,.15)}
+.work-section,.about-section,.activity-section{border-color:rgba(207,218,255,.13)}
+.project-card{background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.008) 70%),var(--surface);border-color:rgba(207,218,255,.13);box-shadow:inset 0 1px rgba(255,255,255,.035)}
+.project-card:hover{border-color:rgba(var(--accent-rgb),.48);box-shadow:0 18px 50px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.07)}
+.project-search-wrap,.filter-wrap{background:rgba(17,21,30,.76);border-color:rgba(207,218,255,.15)}
+.about-mark{background:radial-gradient(circle at 50% 45%,rgba(var(--accent-rgb),.15),transparent 68%),linear-gradient(145deg,rgba(255,255,255,.025),transparent),var(--surface);border-color:rgba(207,218,255,.14)}
+.skill-list span{border-color:rgba(207,218,255,.15);background:rgba(255,255,255,.018)}
+.contact-card{background:radial-gradient(ellipse at 82% 10%,rgba(var(--accent-rgb),.15),transparent 42%),linear-gradient(125deg,rgba(255,255,255,.045),rgba(255,255,255,.006) 64%),var(--surface);border-color:rgba(var(--accent-rgb),.28);box-shadow:0 28px 90px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.045)}
+.contact-orb{border-color:rgba(var(--accent-rgb),.3);background:radial-gradient(circle,rgba(var(--accent-rgb),.09),transparent 70%)}
+.github-stats,.activity-item,.site-footer{border-color:rgba(207,218,255,.13)}
+.command-palette{background:rgba(17,21,30,.97);border-color:rgba(var(--accent-rgb),.4);backdrop-filter:blur(20px)}
+#toast{background:rgba(23,28,40,.96);border-color:rgba(var(--accent-rgb),.4);backdrop-filter:blur(16px)}
+:focus-visible{outline-color:var(--accent-2)}
+@media(max-width:850px){.hero{min-height:unset}}
+@media(prefers-reduced-motion:reduce){body{background-attachment:scroll}}
